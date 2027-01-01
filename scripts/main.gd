@@ -37,6 +37,7 @@ func _on_plot_pressed(index: int) -> void:
         # زراعة قمح افتراضية
         FarmManager.plant(index, "wheat")
         status_label.text = "تمت زراعة القمح في الأرض %d" % (index + 1)
+        _refresh_ui()
     else:
         status_label.text = "المحصول ينمو..."
 
